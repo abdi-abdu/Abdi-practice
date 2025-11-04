@@ -1,0 +1,87 @@
+html,  body {
+    height: 100%;
+    width: 100%;
+    
+}
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(102, 102, 241);
+    padding: 20px;
+    margin-left: 210px;
+    text-decoration: none;
+
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+span{
+    color: black;
+}
+nav a {
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+nav a:hover {
+    color: aqua;
+}
+.recipes {
+    padding-bottom: 80px;
+    padding-top: 50px;
+}
+.con{
+    background: rgb(99, 99, 238);
+    color: white;
+    margin-left: 600px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 5px;
+}
+
+.sub-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin-left: 220px;
+    margin-top: 10px;
+}
+
+.sub-section a {
+    text-decoration: none;
+    padding: 30px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: #707689;
+    width: 350px;
+    height: 40px;
+}
+
+.sub-section a p {
+    text-align: center;
+    margin-top: -10px;
+}
+
+.sub-section :hover {
+    background-color: rgb(109, 109, 243);
+    transition: .5s;
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    height: 80px;
+    margin-top: 320px;
+    border-bottom-left-radius: 10px;
+}
+footer p {
+    padding: 25px;
+}
+footer span {
+    color: rgb(102, 102, 241);
+}

@@ -1,8 +1,4 @@
-html,  body {
-    height: 100%;
-    width: 100%;
-    
-}
+/* Keep your original header styles */
 .logo {
     font-size: 30px;
     font-weight: bold;
@@ -10,27 +6,31 @@ html,  body {
     padding: 20px;
     margin-left: 210px;
     text-decoration: none;
-
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
-span{
+
+span {
     color: black;
 }
+
 nav a {
     font-size: 20px;
     color: black;
     text-decoration: none;
     margin-left: 20px;
-    font-family:Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
 }
+
 nav a:hover {
     color: aqua;
 }
+
 .recipes {
     padding-bottom: 80px;
     padding-top: 50px;
 }
-.con{
+
+.con {
     background: rgb(99, 99, 238);
     color: white;
     margin-left: 600px;
@@ -40,28 +40,41 @@ nav a:hover {
     padding-right: 15px;
     border-radius: 5px;
 }
+
+/* RESPONSIVE CONTENT STARTS HERE */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Content Section - Made Responsive */
 .content-section {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-left: 220px;
-    margin-top: 30px;
+    flex-direction: column;
     gap: 2rem;
+    margin: 2rem auto;
+    width: 90%;
+    max-width: 1200px;
+    align-items: center;
 }
 
 .text-content {
-    flex: 1;
+    width: 100%;
 }
+
 .text-content h1 {
-    font-size: 40px;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
     font-weight: bold;
+    margin-bottom: 1rem;
 }
 
 .text-content p {
     margin-bottom: 1rem;
-    font-size: 20px;
+    font-size: 1rem;
+    line-height: 1.6;
 }
-
 
 .contact-btn {
     background-color: #6366f1;
@@ -70,78 +83,219 @@ nav a:hover {
     padding: 0.75rem 1.5rem;
     border-radius: 8px;
     font-weight: 600;
-    font-size: 30px;
+    font-size: 1rem;
     text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s;
 }
+
 .contact-btn:hover {
     background-color: rgb(8, 8, 109);
 }
+
 .image-container {
-    flex: 1;
+    width: 100%;
 }
+
 .image-container img {
-    width: 550px;
-    height: 400px;
+    width: 100%;
+    height: auto;
     border-radius: 12px;
     object-fit: cover;
 }
 
-.subs-section {
+/* Main Layout with Sidebar */
+.main-layout {
     display: flex;
-    padding: 20px;
-    margin-left: 150px;
-    flex-direction: row;
-    margin-top: -170px;
-
-
+    flex-direction: column;
+    gap: 2rem;
+    margin: 2rem auto;
+    width: 90%;
+    max-width: 1200px;
 }
 
+/* Sidebar */
+.sidebar {
+    width: 100%;
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    order: 2;
+}
 
+.sidebar h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.about-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.info-item {
+    padding: 1rem;
+    background: white;
+    border-radius: 6px;
+    border-left: 4px solid #6366f1;
+}
+
+.info-item h4 {
+    color: #6366f1;
+    margin-bottom: 0.5rem;
+}
+
+/* Main Content */
+.main-content {
+    width: 100%;
+    order: 1;
+}
+
+/* Section Heading - FIXED POSITION */
+.section-heading {
+    text-align: center;
+    margin: 3rem 0 1rem 0;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    width: 100%;
+    clear: both;
+}
+
+/* Photo Grid - Made Responsive */
 .photo-links {
     display: grid;
-    grid-template-columns: repeat(3,1fr);
-    flex-direction: row;
-    border-radius: 15px;
-    margin-left: 210px;
-    margin-top: -40px;
-   
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 1rem 0 2rem 0; /* Reduced top margin since heading is separate */
+    margin-left: 0;
 }
+
 .photo-links a {
     color: gray;
     text-decoration: none;
-    padding-left: 20px;
+    display: block;
+    padding-left: 0;
 }
+
+.photo-links img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
 .photo-links a p {
-    padding-left: 10px;
-    margin-bottom: -15px;
+    padding-left: 0;
+    margin-bottom: 0.5rem;
 }
+
 .p {
     color: black;
-    font-size: 22px;
-     margin-top: -1px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0.5rem 0 0.25rem 0;
 }
- .photo-links img {
-    display: block;
-    border-radius: 20px;
-    padding: 10px;
-    width: 380px;
-    height: 180px;
-}
-h2{
-    text-align: center;
-}
+
+/* Footer - Made Responsive */
 footer {
     background-color: black;
     color: white;
     text-align: center;
-    font-size: 20px;
-    height: 80px;
-    margin-top: 70px;
-    border-bottom-left-radius: 10px;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+    font-size: 1rem;
+    height: auto;
 }
+
 footer p {
-    padding: 25px;
+    padding: 1rem 0;
 }
+
 footer span {
     color: rgb(102, 102, 241);
 }
+
+/* Tablet Styles */
+@media (min-width: 768px) {
+    .content-section {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    
+    .text-content, .image-container {
+        flex: 1;
+    }
+    
+    .main-layout {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    
+    .sidebar {
+        width: 300px;
+        order: 1;
+        position: sticky;
+        top: 2rem;
+    }
+    
+    .main-content {
+        width: calc(100% - 330px);
+        order: 2;
+    }
+    
+    .photo-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .section-heading {
+        margin: 3rem 0 1.5rem 0;
+    }
+}
+
+/* Desktop Styles */
+@media (min-width: 1024px) {
+    .photo-links {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .image-container img {
+        height: 400px;
+    }
+    
+    .section-heading {
+        margin: 4rem 0 2rem 0;
+    }
+}
+
+/* Large Desktop - Keep your original margins */
+@media (min-width: 1400px) {
+    .content-section {
+        margin-left: 220px;
+        margin-top: 30px;
+    }
+    
+    .subs-section {
+        margin-left: 150px;
+    }
+    
+    .photo-links {
+        margin-left: 210px;
+        margin-top: 0; /* Changed from -40px to 0 */
+    }
+    
+    .photo-links a {
+        padding-left: 20px;
+    }
+    
+    .photo-links a p {
+        padding-left: 10px;
+    }
+    
+    h2 {
+    margin-left: 210px;
+    text-align: center;
+    width: calc(100% - 210px);
+}
+    }
